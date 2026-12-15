@@ -7,6 +7,12 @@
 
 Counterparty evidence for people, businesses and agents. Version 0.4.1 is a **free beta** with fictional examples, account-linked monthly limits and structured API/MCP discovery. It does not verify identity or give an automatic compliance verdict.
 
+## Start with a fictional example
+
+[Open the public site](https://vrfkyc.alicelabs.site) and inspect its fixed fictional example before signing in or entering any personal data. Compare what the sources report against what remains unresolved. The public GitHub Pages preview cannot run a real search; account actions lead to the separate hosted beta.
+
+For a local copy of that static walkthrough, use Node.js 24, run `npm ci` and then `npm run dev:pages`. A result is supporting evidence for a review, not identity verification or a compliance decision. If this distinction is useful to your workflow, star the repo or [report an issue with fictional inputs](https://github.com/eddyflores100-lang/vrfkyc/issues).
+
 ## Website and application
 
 - Public website: `https://vrfkyc.alicelabs.site` (GitHub Pages; requires the custom-domain DNS configuration).
